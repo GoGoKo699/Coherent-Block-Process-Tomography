@@ -237,7 +237,7 @@ This is a project-defined understanding route. It has **12 background/preliminar
 - **Central question:** Why can separate estimates of many vector actions, which need not form a consistent physical map, still yield one accurate channel?
 - **Understanding target:** Explain the feasible CPTP Choi fit minimizing the maximum discrepancy over the net; use the truth as a feasible candidate and the net approximation to bound the full reshape operator norm, hence the diamond-norm error.
 - **Dependencies and story role:** M03–M06, M23, M28; connects the two proof directions on the same operational loss.
-- **Conceptual connection:** Because $m$ blocks of size $k$ cost exactly $mk$ queries, the lower and upper match at order $D^3/(\sqrt k\,\epsilon^2)$ throughout $1\le k\le b^2$ for every $a\ge1$, $b\ge2$ and sufficiently small accuracy parameter. Classical fitting efficiency is a separate resource question.
+- **Conceptual connection:** Because $m$ blocks of size $k$ cost exactly $mk$ queries, the lower and upper match at order $`D^3/(\sqrt{k}\epsilon^2)`$ throughout $1\le k\le b^2$ for every $a\ge1$, $b\ge2$ and sufficiently small accuracy parameter. Classical fitting efficiency is a separate resource question.
 - **Sources:** Watrous §§1.2.1, 2.2.2, 3.3.2; [model](../science/model.md), [construction](../science/upper-bound.md), [interpretation](../science/interpretation.md).
 
 ### M30 — The tradeoff as a whole
