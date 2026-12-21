@@ -1,0 +1,18 @@
+# Coherent-Block Process Tomography
+
+> Matching minimax query complexity for full channel tomography in the unhalved diamond norm with classically adaptive, bounded parallel coherent blocks: Theta((ab)^3/(sqrt(k) epsilon^2)), for input dimension a>=1, output dimension b>=2, block cap 1<=k<=b^2, sufficiently small universal epsilon, and success probability >=2/3.
+
+- [Overview](README.md): question, theorem, examples and limitations.
+- [Scientific account](science/README.md): reading order.
+- [Model](science/model.md): channel access, allowed block testers, definitions and exact theorem.
+- [Lower bound](science/lower-bound.md): tester normalization, TP-induced marginal identity, Schur tail, adaptive Fisher information and minimax bound.
+- [Upper bound](science/upper-bound.md): Choi probes, debiased collective estimator, CP covariance, reshape and robust directional estimation.
+- [Interpretation](science/interpretation.md): dimensions, comparison, endpoints and open regimes.
+- [Learning](learning/README.md): textbook foundations and research route.
+- [Anchor bridge](learning/ANCHOR_BRIDGE.md): educational source mapping.
+- [Milestones](learning/MILESTONES.md): 30 learning steps.
+- [References](references/RELATED_WORK.md): scope and literature.
+- [Bibliography](references/bibliography.bib): citation records.
+- [Verification](verification/README.md): reproducible finite algebra checks and explicit limitations.
+
+Do not extend the theorem to causally interleaved serial blocks, coherent carryover between blocks, larger-block matching rates, or native implementation resources. The finite checks are not an implementation of the full estimator or substitutes for the proofs.
