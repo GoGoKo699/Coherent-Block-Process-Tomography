@@ -1,0 +1,14 @@
+# Learning the project
+
+**Question.** How much can joint quantum measurements on a limited number of *parallel* uses of an unknown quantum channel reduce the cost of reconstructing that channel to a prescribed diamond-norm accuracy?
+
+This learning route starts with one channel, one reference system and one measurement, then builds up to the information-theoretic converse and the constructive estimator. It distinguishes what is accessible within a block from what can be retained between blocks.
+
+- [Educational anchor and bridge](ANCHOR_BRIDGE.md) — the relevant parts of Watrous's textbook and how their conventions translate to this project.
+- [30-milestone map](MILESTONES.md) — the common understanding targets, in dependency order. Background (M01–M12) develops the framework; narrative (M13–M30) develops and connects both proof directions and their scope.
+- [Scientific model](../science/model.md) — precise task, resources, error metric and statements.
+- [Converse](../science/lower-bound.md) — information bound uniform over arbitrary parallel inputs and adaptive classical histories.
+- [Construction](../science/upper-bound.md) — Bell-pair inputs, debiased collective estimation, robust projected-vector means and diamond-norm error control.
+- [Interpretation and limits](../science/interpretation.md) — what the tradeoff establishes, and what remains open.
+
+The anchor supplies foundational quantum information. The scientific account supplies the project-specific statistical and representation-theoretic and robust-estimation arguments; the milestone map points to them without treating textbook coverage as a proof of the new theorem. Neither the map nor the results assume that a reader has already mastered the material.
