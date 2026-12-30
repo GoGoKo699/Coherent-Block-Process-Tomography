@@ -242,6 +242,8 @@ This is a project-defined understanding route. It has **12 background/preliminar
 
 ### M30 — The tradeoff as a whole
 
+**Application.** Construct a measurement using two Gaussian columns. Compare its repeated outcomes with ordinary Choi collisions. [Check the argument](../science/return-estimation.md).
+
 - **Central question:** What has this work established about useful quantum coherence in channel tomography, and what has it not established?
 - **Understanding target:** Synthesize the arbitrary-input converse, Bell-pair measurement construction, $k=1$ endpoint, exact rectangular-channel matching window and remaining gap to unrestricted coherent estimation.
 - **Dependencies and story role:** M13–M29, building on M12; integrates the entire contribution and its scientific consequences.

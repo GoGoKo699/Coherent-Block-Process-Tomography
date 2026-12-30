@@ -47,6 +47,12 @@ The covariance of a debiased block estimate lets fresh outputs be measured along
 
 [Result and argument](science/adaptive-purity.md)
 
+## Estimating a two-call return
+
+One forward call per experiment and only classical memory suffice for o(d) calls at additive error 0.1 and confidence two thirds. The optimal sublinear rate remains open.
+
+[Derivation](science/return-estimation.md) · [Quantum-Recurrence-Query-Depth](https://github.com/GoGoKo699/Quantum-Recurrence-Query-Depth)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
