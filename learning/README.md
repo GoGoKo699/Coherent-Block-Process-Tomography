@@ -12,3 +12,9 @@ This learning route starts with one channel, one reference system and one measur
 - [Interpretation and limits](../science/interpretation.md) — what the tradeoff establishes, and what remains open.
 
 The anchor supplies foundational quantum information. The scientific account supplies the project-specific statistical and representation-theoretic and robust-estimation arguments; the milestone map points to them without treating textbook coverage as a proof of the new theorem. Neither the map nor the results assume that a reader has already mastered the material.
+
+## Learning a measurement for the Kraus rank test
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2, 7.1 and 7.2 alongside the existing milestones. Contract the block estimator covariance first to a matrix square and then against two copies of the state. Which term controls the cost of learning a measurement basis?
+
+[Work through the argument](../science/adaptive-purity.md).
