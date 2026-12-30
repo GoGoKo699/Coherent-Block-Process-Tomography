@@ -18,3 +18,7 @@ The anchor supplies foundational quantum information. The scientific account sup
 Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§2.2, 7.1 and 7.2 alongside the existing milestones. Contract the block estimator covariance first to a matrix square and then against two copies of the state. Which term controls the cost of learning a measurement basis?
 
 [Work through the argument](../science/adaptive-purity.md).
+
+## Estimating a two-call return
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 2 and 7. Construct a measurement using two Gaussian columns. Compare its repeated outcomes with ordinary Choi collisions. Then follow the [joint argument](../science/return-estimation.md).
